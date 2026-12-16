@@ -71,10 +71,11 @@ Technologies below reflect tools used in professional work and documented projec
 ### Databases & data
 
 <p>
-  <img src="https://skillicons.dev/icons?i=postgres,mysql,sqlite,mongodb&perline=8" alt="PostgreSQL, MySQL, SQLite and MongoDB" />
+  <img src="https://skillicons.dev/icons?i=postgres,mysql,mongodb&perline=8" alt="PostgreSQL, MySQL, SQLite and MongoDB" />
 </p>
 <p>
   <img src="https://img.shields.io/badge/Microsoft%20SQL%20Server-CC2927?style=flat-square&logo=microsoftsqlserver&logoColor=white" alt="Microsoft SQL Server" />
+  <img src="https://img.shields.io/badge/SQLite-003B57?style=flat-square&logo=sqlite&logoColor=white" alt="SQLite" />
   <img src="https://img.shields.io/badge/Apache%20Spark-E25A1C?style=flat-square&logo=apachespark&logoColor=white" alt="Apache Spark" />
 </p>
 
@@ -90,9 +91,10 @@ Technologies below reflect tools used in professional work and documented projec
 ### DevOps, infrastructure & tools
 
 <p>
-  <img src="https://skillicons.dev/icons?i=docker,linux,nginx,git,github,githubactions,figma&perline=8" alt="Docker, Linux, Nginx, Git, GitHub, GitHub Actions and Figma" />
+  <img src="https://skillicons.dev/icons?i=docker,linux,nginx,git,figma&perline=8" alt="Docker, Linux, Nginx, Git, GitHub, GitHub Actions and Figma" />
 </p>
 <p>
+  <img src="https://img.shields.io/badge/GitHub%20Actions-CI%2FCD-2088FF?style=flat-square&logo=githubactions&logoColor=white" alt="GitHub Actions" />
   <img src="https://img.shields.io/badge/Dokploy-111827?style=flat-square" alt="Dokploy" />
   <img src="https://img.shields.io/badge/CI%2FCD-Codemagic-1D9BF0?style=flat-square" alt="CI/CD and Codemagic" />
   <img src="https://img.shields.io/badge/Agile-Scrum%20%2F%20Kanban-0A66C2?style=flat-square" alt="Agile Scrum and Kanban" />
