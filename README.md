@@ -111,6 +111,7 @@ These public repositories provide examples of my technical interests and work. S
 - [Flutter BaseApp](https://github.com/sylvere36/flutter.baseapp) — Flutter starter architecture using Clean Architecture and DDD principles.
 - [EasySMI](https://github.com/sylvere36/easy-smi) — Modular Flutter application foundation.
 - [LatDior Contract Management](https://github.com/sylvere36/LatDiorContractManagement) — Scala/Spark project for reading and transforming sales and contract data.
+- [NoSQL E-commerce with MongoDB](https://github.com/sylvere36/projet_nosql_ecommerce_mongodb_akambi_sylvere) — Python/MongoDB project demonstrating relational-to-document migration, denormalization, indexing, and aggregation queries.
 
 ## Current focus
 
